@@ -1,0 +1,19 @@
+[
+    {
+    "firstname":"Hacker1",
+    "lastname":"QA1",
+    "email":"hacker1qa@email.com"
+},
+{
+    "firstname":"Hacker2",
+    "lastname":"QA2",
+    "email":"hacker2qa@email.com"
+},
+{
+    "firstname":"Hacker3",
+    "lastname":"QA3",
+    "email":"hacker3qa@email.com"
+}
+
+
+]
