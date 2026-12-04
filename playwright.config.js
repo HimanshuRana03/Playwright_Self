@@ -22,7 +22,7 @@ export default defineConfig({
   retries: process.env.CI ? 2 : 0,
   //retries ko 1 kar diya hai taki agar test fail ho jaye to 1 baar aur run ho jaye
   /* Opt out of parallel tests on CI. */
-  workers: process.env.CI ? 1 : undefined,
+  workers: process.env.CI ? 1 : 1,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: [['html', { open: 'always' }]],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
@@ -33,11 +33,15 @@ export default defineConfig({
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     testIdAttribute:'data-test',
     trace: 'on-first-retry',
-    actionTimeout: 10000,
+    actionTimeout: 15000,
     screenshot:'only-on-failure',
     video:'retain-on-failure',
+    navigationTimeout: 60000
   },
-
+    timeout: 90000,
+    expect: {
+        timeout: 10000
+    },
   /* Configure projects for major browsers */
   projects: [
     {
@@ -70,10 +74,10 @@ export default defineConfig({
     //   name: 'Microsoft Edge',
     //   use: { ...devices['Desktop Edge'], channel: 'msedge' },
     // },
-    // {
-    //   name: 'Google Chrome',
-    //   use: { ...devices['Desktop Chrome'], channel: 'chrome' },
-    // },
+    {
+      name: 'Google Chrome',
+      use: { ...devices['Desktop Chrome'], channel: 'chrome' },
+    },
   ],
 
   /* Run your local dev server before starting the tests */

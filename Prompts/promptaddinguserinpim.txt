@@ -1,0 +1,10 @@
+
+Generate a Playwright test for the following scenario:
+1. Navigate to 'https://opensource-demo.orangehrmlive.com`. 
+2. Login to OrangeHRM with username:"Admin" and password: "admin123"
+3. Navigate to the "PIM" module using the left side menu bar
+4. Click on "Add"
+5. Enter first name as "John" and last name as "Doe" 
+6. Click "Save"
+7. Verify that the employee profile page is displayed
+8. Confirm that "John Doe" is shown on the top
