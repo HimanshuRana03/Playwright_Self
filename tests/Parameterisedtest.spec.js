@@ -26,14 +26,16 @@ arrayofobjects.forEach((formdata)=>
 {
 test(`test2 for user ${formdata.first}`,async({page})=>{
 await page.getByRole('link', { name: 'Recruitment' }).click()
-await page.getByRole('heading', { name: 'Candidates' }).isVisible()
+await expect(page.getByRole('heading', { name: 'Candidates' })).toBeVisible()
 await page.getByRole('button', { name: ' Add' }).click()
 await page.getByRole('textbox', { name: 'First Name' }).fill(formdata.first)
 await page.getByRole('textbox', { name: 'Last Name' }).fill(formdata.last)
 await page.getByRole('option', { name: 'Senior QA Lead' })
 await page.getByRole('textbox', { name: 'Type here' }).first().fill(formdata.email)
-await page.locator('.oxd-icon.bi-calendar').click()
-await page.getByText('10').click()
+const applicationDate = new Date()
+applicationDate.setDate(applicationDate.getDate() - 1)
+const formattedApplicationDate = `${applicationDate.getFullYear()}-${String(applicationDate.getDate()).padStart(2, '0')}-${String(applicationDate.getMonth() + 1).padStart(2, '0')}`
+await page.getByPlaceholder('yyyy-dd-mm').fill(formattedApplicationDate)
 await page.getByRole('button', { name: 'Save' }).click()
 await expect(page.getByRole('heading', { name: 'Application Stage' })).toBeVisible()
 

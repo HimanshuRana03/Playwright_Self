@@ -1,0 +1,336 @@
+- generic [ref=f5e1]:
+  - generic [ref=f5e2]:
+    - generic [ref=f5e3]:
+      - link:
+        - /url: admin.htm
+        - img [ref=f5e4] [cursor=pointer]
+      - link "ParaBank":
+        - /url: index.htm
+        - img "ParaBank" [ref=f5e5] [cursor=pointer]
+      - paragraph [ref=f5e6]: Experience the difference
+    - generic [ref=f5e7]:
+      - list [ref=f5e8]:
+        - listitem [ref=f5e9]: Solutions
+        - listitem [ref=f5e10]:
+          - link "About Us" [ref=f5e11] [cursor=pointer]:
+            - /url: about.htm
+        - listitem [ref=f5e12]:
+          - link "Services" [ref=f5e13] [cursor=pointer]:
+            - /url: services.htm
+        - listitem [ref=f5e14]:
+          - link "Products" [ref=f5e15] [cursor=pointer]:
+            - /url: http://www.parasoft.com/jsp/products.jsp
+        - listitem [ref=f5e16]:
+          - link "Locations" [ref=f5e17] [cursor=pointer]:
+            - /url: http://www.parasoft.com/jsp/pr/contacts.jsp
+        - listitem [ref=f5e18]:
+          - link "Admin Page" [ref=f5e19] [cursor=pointer]:
+            - /url: admin.htm
+      - list [ref=f5e20]:
+        - listitem [ref=f5e21]:
+          - link "home" [ref=f5e22] [cursor=pointer]:
+            - /url: index.htm
+        - listitem [ref=f5e23]:
+          - link "about" [ref=f5e24] [cursor=pointer]:
+            - /url: about.htm
+        - listitem [ref=f5e25]:
+          - link "contact" [ref=f5e26] [cursor=pointer]:
+            - /url: contact.htm
+    - generic [ref=f5e27]:
+      - generic [ref=f5e28]:
+        - heading "Customer Login" [level=2] [ref=f5e29]
+        - generic [ref=f5e30]:
+          - generic [ref=f5e31]:
+            - paragraph [ref=f5e32]: Username
+            - textbox [active] [ref=f5e34]
+            - paragraph [ref=f5e35]: Password
+            - textbox [ref=f5e37]
+            - button "Log In" [ref=f5e39] [cursor=pointer]
+          - paragraph [ref=f5e40]:
+            - link "Forgot login info?" [ref=f5e41] [cursor=pointer]:
+              - /url: lookup.htm
+          - paragraph [ref=f5e42]:
+            - link "Register" [ref=f5e43] [cursor=pointer]:
+              - /url: register.htm
+      - generic [ref=f5e44]:
+        - text: "Available Bookstore SOAP services:"
+        - table [ref=f5e45]:
+          - rowgroup [ref=f5e46]:
+            - row [ref=f5e47]:
+              - cell "Bookstore" [ref=f5e48]:
+                - text: Bookstore
+                - list
+              - cell [ref=f5e49]:
+                - generic [ref=f5e50]: "Parasoft Bookstore Web service with a database backend. Includes a total of 9 book items. Endpoint address:"
+                - text: "https://parabank.parasoft.com/parabank/services/store-01 WSDL :"
+                - 'link "{http://store.parabank.parasoft.com/}Bookstore" [ref=f5e51] [cursor=pointer]':
+                  - /url: https://parabank.parasoft.com/parabank/services/store-01?wsdl
+                - text: "Target namespace: http://store.parabank.parasoft.com/"
+            - row [ref=f5e52]:
+              - cell "Bookstore (Version 2.0)" [ref=f5e53]:
+                - text: Bookstore (Version 2.0)
+                - list
+              - cell [ref=f5e54]:
+                - generic [ref=f5e55]: "Parasoft Bookstore Web service with a database backend. Includes a total of 9 book items. Endpoint address:"
+                - text: "https://parabank.parasoft.com/parabank/services/store-01V2 WSDL :"
+                - 'link "{http://store.parabank.parasoft.com/}Bookstore" [ref=f5e56] [cursor=pointer]':
+                  - /url: https://parabank.parasoft.com/parabank/services/store-01V2?wsdl
+                - text: "Target namespace: http://store.parabank.parasoft.com/"
+            - row [ref=f5e57]:
+              - cell "Bookstore (WS-Security Username Token)" [ref=f5e58]:
+                - list
+              - cell [ref=f5e60]:
+                - generic [ref=f5e61]: "Parasoft Bookstore Web service secured using WS-Security Username Token. Clients need to authenticate themselves using Username Token. username:soatest password:soatest Endpoint address:"
+                - text: "https://parabank.parasoft.com/parabank/services/store-wss-01 WSDL :"
+                - 'link "{http://store.parabank.parasoft.com/}Bookstore" [ref=f5e62] [cursor=pointer]':
+                  - /url: https://parabank.parasoft.com/parabank/services/store-wss-01?wsdl
+                - text: "Target namespace: http://store.parabank.parasoft.com/"
+            - row [ref=f5e63]:
+              - cell "Bookstore (WS-Security Signature)" [ref=f5e64]:
+                - list
+              - cell [ref=f5e66]:
+                - generic [ref=f5e67]:
+                  - text: Parasoft Bookstore Web service secured using WS-Security Signature. Clients need to sign the SOAP Body using the key store
+                  - link "soatest.pfx" [ref=f5e68] [cursor=pointer]:
+                    - /url: soatest.pfx
+                  - text: "key store password: security certificate alias: soatest private key alias: soatest algorithm: RSA Responses have the SOAP Body signed using the same certificate. Endpoint address:"
+                - text: "https://parabank.parasoft.com/parabank/services/store-wss-02 WSDL :"
+                - 'link "{http://store.parabank.parasoft.com/}Bookstore" [ref=f5e69] [cursor=pointer]':
+                  - /url: https://parabank.parasoft.com/parabank/services/store-wss-02?wsdl
+                - text: "Target namespace: http://store.parabank.parasoft.com/"
+            - row [ref=f5e70]:
+              - cell "Bookstore (WS-Security Encryption)" [ref=f5e71]:
+                - list
+              - cell [ref=f5e73]:
+                - generic [ref=f5e74]:
+                  - text: Parasoft Bookstore Web service secured using WS-Security Encryption. Clients need to encrypt the SOAP Body using the key store
+                  - link "soatest.pfx" [ref=f5e75] [cursor=pointer]:
+                    - /url: soatest.pfx
+                  - text: "key store password: security public key alias: soatest Responses have the SOAP Body encrypted using the same key. Endpoint address:"
+                - text: "https://parabank.parasoft.com/parabank/services/store-wss-03 WSDL :"
+                - 'link "{http://store.parabank.parasoft.com/}Bookstore" [ref=f5e76] [cursor=pointer]':
+                  - /url: https://parabank.parasoft.com/parabank/services/store-wss-03?wsdl
+                - text: "Target namespace: http://store.parabank.parasoft.com/"
+            - row [ref=f5e77]:
+              - cell "Bookstore (WS-Security Signature and Encryption)" [ref=f5e78]:
+                - list
+              - cell [ref=f5e80]:
+                - generic [ref=f5e81]:
+                  - text: Parasoft Bookstore Web service secured using WS-Security Signature and Encryption. Clients need to sign, then encrypt the SOAP Body using the key store
+                  - link "soatest.pfx" [ref=f5e82] [cursor=pointer]:
+                    - /url: soatest.pfx
+                  - text: "key store password: security key alias: soatest Responses have the SOAP Body signed, then encrypted using the same key Endpoint address:"
+                - text: "https://parabank.parasoft.com/parabank/services/store-wss-04 WSDL :"
+                - 'link "{http://store.parabank.parasoft.com/}Bookstore" [ref=f5e83] [cursor=pointer]':
+                  - /url: https://parabank.parasoft.com/parabank/services/store-wss-04?wsdl
+                - text: "Target namespace: http://store.parabank.parasoft.com/"
+        - text: "Bookstore services:"
+        - table [ref=f5e84]:
+          - rowgroup [ref=f5e85]:
+            - row [ref=f5e86]:
+              - cell "Method" [ref=f5e87]
+              - cell "Parameters" [ref=f5e88]
+              - cell "Description" [ref=f5e89]
+            - row [ref=f5e90]:
+              - cell "getItemById" [ref=f5e91]
+              - cell "int" [ref=f5e92]
+              - cell "Returns the Book object with the given item id. Valid id values are 1- 9, or if you add a new entry using the addNewItemToInventory method, you can retrieve a Book using the new id." [ref=f5e93]
+            - row [ref=f5e94]:
+              - cell "getItemByTitle" [ref=f5e95]
+              - cell "string" [ref=f5e96]
+              - 'cell "Returns a list of Book objects that match your title search query. The Book''s price value will increase by $1.00 every 5 invocations. Example keywords: linux, java, C++, program. Leave it blank to get ALL the books in the database." [ref=f5e97]'
+            - row [ref=f5e98]:
+              - cell "addItemToCart" [ref=f5e99]
+              - cell "int, int, int" [ref=f5e100]
+              - cell "Adds a specified amount of Books to a cart. If no cartId is given or if the cartId is equal to 0, a unique Id will be genearted for the user. All carts that are inactive for 20 minutes will be removed." [ref=f5e101]
+            - row [ref=f5e102]:
+              - cell "getItemsInCart" [ref=f5e103]
+              - cell "int" [ref=f5e104]
+              - cell "Returns a list of items that exist in the specified cart." [ref=f5e105]
+            - row [ref=f5e106]:
+              - cell "updateItemInCart" [ref=f5e107]
+              - cell "int, int, int" [ref=f5e108]
+              - cell "Update an existing order in a cart. Cannot update an order where quantity supplied is greater than the quantity in stock. Possible to update na order to have zero quantity." [ref=f5e109]
+            - row [ref=f5e110]:
+              - cell "submitOrder" [ref=f5e111]
+              - cell "int" [ref=f5e112]
+              - cell "Submits the items in a cart. This removes all the existing items in the cart and deletes the cartId." [ref=f5e113]
+            - row [ref=f5e114]:
+              - cell "addNewItemToInventory" [ref=f5e115]
+              - cell "Book" [ref=f5e116]
+              - cell "Add new book entries into the database. All new entries that are not accessed within 20 minutes will be removed from the database." [ref=f5e117]
+        - text: "Available ParaBank SOAP services:"
+        - table [ref=f5e118]:
+          - rowgroup [ref=f5e119]:
+            - row [ref=f5e120]:
+              - cell [ref=f5e121]:
+                - text: LoanProcessorService
+                - list [ref=f5e122]:
+                  - listitem [ref=f5e123]: requestLoan
+              - cell [ref=f5e124]:
+                - text: "Endpoint address: https://parabank.parasoft.com/parabank/services/LoanProcessor WSDL :"
+                - 'link "{http://service.parabank.parasoft.com/}LoanProcessorServiceImplService" [ref=f5e125] [cursor=pointer]':
+                  - /url: https://parabank.parasoft.com/parabank/services/LoanProcessor?wsdl
+                - text: "Target namespace: http://service.parabank.parasoft.com/"
+            - row [ref=f5e126]:
+              - cell "ParaBankService" [ref=f5e127]:
+                - text: ParaBankService
+                - list
+              - cell [ref=f5e128]:
+                - text: "Endpoint address: https://parabank.parasoft.com/parabank/services/ParaBank WSDL :"
+                - 'link "{http://service.parabank.parasoft.com/}ParaBank" [ref=f5e129] [cursor=pointer]':
+                  - /url: https://parabank.parasoft.com/parabank/services/ParaBank?wsdl
+                - text: "Target namespace: http://service.parabank.parasoft.com/"
+        - text: "ParaBank services:"
+        - table [ref=f5e130]:
+          - rowgroup [ref=f5e131]:
+            - row [ref=f5e132]:
+              - cell "Method" [ref=f5e133]
+              - cell "Parameters" [ref=f5e134]
+              - cell "Description" [ref=f5e135]
+            - row [ref=f5e136]:
+              - cell "getAccount" [ref=f5e137]
+              - cell "int" [ref=f5e138]
+              - cell "Returns account information for a given account number." [ref=f5e139]
+            - row [ref=f5e140]:
+              - cell "buyPosition" [ref=f5e141]
+              - cell "int, int, string, string, int, double" [ref=f5e142]
+              - cell "Buy a position." [ref=f5e143]
+            - row [ref=f5e144]:
+              - cell "deposit" [ref=f5e145]
+              - cell "int, double" [ref=f5e146]
+              - cell "Deposit funds into the given account." [ref=f5e147]
+            - row [ref=f5e148]:
+              - cell "startupJmsListener" [ref=f5e149]
+              - cell [ref=f5e150]
+              - cell "Enable JMS message listener." [ref=f5e151]
+            - row [ref=f5e152]:
+              - cell "shutdownJmsListener" [ref=f5e153]
+              - cell [ref=f5e154]
+              - cell "Disable JMS message listener." [ref=f5e155]
+            - row [ref=f5e156]:
+              - cell "sellPosition" [ref=f5e157]
+              - cell "int, int, int, int, double" [ref=f5e158]
+              - cell "Sell a position." [ref=f5e159]
+            - row [ref=f5e160]:
+              - cell "login" [ref=f5e161]
+              - cell "string, string" [ref=f5e162]
+              - cell "Return the customer id for the given username and password." [ref=f5e163]
+            - row [ref=f5e164]:
+              - cell "getCustomer" [ref=f5e165]
+              - cell "int" [ref=f5e166]
+              - cell "Return customer information for the given customer number." [ref=f5e167]
+            - row [ref=f5e168]:
+              - cell "getAccounts" [ref=f5e169]
+              - cell "int" [ref=f5e170]
+              - cell "Return a list of accounts for a given customer." [ref=f5e171]
+            - row [ref=f5e172]:
+              - cell "setParameter" [ref=f5e173]
+              - cell "string, string" [ref=f5e174]
+              - cell "Sets the value of a given configuration parameter." [ref=f5e175]
+            - row [ref=f5e176]:
+              - cell "getPositionHistory" [ref=f5e177]
+              - cell "int, Date, Date" [ref=f5e178]
+              - cell "Return position history for a given position id and date range." [ref=f5e179]
+            - row [ref=f5e180]:
+              - cell "requestLoan" [ref=f5e181]
+              - cell "int, double, double, int" [ref=f5e182]
+              - cell "Request a loan." [ref=f5e183]
+            - row [ref=f5e184]:
+              - cell "cleanDB" [ref=f5e185]
+              - cell [ref=f5e186]
+              - cell "Reset database contents to a minimal state." [ref=f5e187]
+            - row [ref=f5e188]:
+              - cell "withdraw" [ref=f5e189]
+              - cell "int, double" [ref=f5e190]
+              - cell "Withdraw funds out of the given account." [ref=f5e191]
+            - row [ref=f5e192]:
+              - cell "getPosition" [ref=f5e193]
+              - cell "int" [ref=f5e194]
+              - cell "Return a position for a given position number." [ref=f5e195]
+            - row [ref=f5e196]:
+              - cell "initializeDB" [ref=f5e197]
+              - cell [ref=f5e198]
+              - cell "Reset database contents to a populated state" [ref=f5e199]
+            - row [ref=f5e200]:
+              - cell "getTransaction" [ref=f5e201]
+              - cell "int" [ref=f5e202]
+              - cell "Return transaction information for a given transaction id." [ref=f5e203]
+            - row [ref=f5e204]:
+              - cell "getPositions" [ref=f5e205]
+              - cell "int" [ref=f5e206]
+              - cell "Return a list of positions for a given customer." [ref=f5e207]
+            - row [ref=f5e208]:
+              - cell "getTransactions" [ref=f5e209]
+              - cell "int" [ref=f5e210]
+              - cell "Return a list of transactions for a given account." [ref=f5e211]
+            - row [ref=f5e212]:
+              - cell "transfer" [ref=f5e213]
+              - cell "int, int, double" [ref=f5e214]
+              - cell "Transfer funds between two accounts." [ref=f5e215]
+            - row [ref=f5e216]:
+              - cell "createAccount" [ref=f5e217]
+              - cell "int, int, int" [ref=f5e218]
+              - cell "Create a new account." [ref=f5e219]
+            - row [ref=f5e220]:
+              - cell "getTransactionsOnDate" [ref=f5e221]
+              - cell "int, string" [ref=f5e222]
+              - cell "Retrieve an account's transactions for a particular date." [ref=f5e223]
+            - row [ref=f5e224]:
+              - cell "getTransactionsByToFromDate" [ref=f5e225]
+              - cell "int, string, string" [ref=f5e226]
+              - cell "Retrieve an account's transactions between a range of dates." [ref=f5e227]
+            - row [ref=f5e228]:
+              - cell "getTransactionsByAmount" [ref=f5e229]
+              - cell "int, double" [ref=f5e230]
+              - cell "Retrieve an account's transactions matching the given monetary amount." [ref=f5e231]
+            - row [ref=f5e232]:
+              - cell "updateCustomer" [ref=f5e233]
+              - cell "int, string, string, string, string, string, string, string, string, string, string" [ref=f5e234]
+              - cell "Update a customer's information." [ref=f5e235]
+        - text: "Available RESTful services:"
+        - table [ref=f5e236]:
+          - rowgroup [ref=f5e237]:
+            - row [ref=f5e238]:
+              - cell [ref=f5e239]:
+                - text: "Endpoint address: https://parabank.parasoft.com/parabank/services/bank WADL :"
+                - link "https://parabank.parasoft.com/parabank/services/bank?_wadl&type=xml" [ref=f5e240] [cursor=pointer]:
+                  - /url: https://parabank.parasoft.com/parabank/services/bank?_wadl&_type=xml
+                - text: "OpenAPI :"
+                - link "https://parabank.parasoft.com/parabank/api-docs/index.html" [ref=f5e241] [cursor=pointer]:
+                  - /url: https://parabank.parasoft.com/parabank/api-docs/index.html
+  - generic [ref=f5e243]:
+    - list [ref=f5e244]:
+      - listitem [ref=f5e245]:
+        - link "Home" [ref=f5e246] [cursor=pointer]:
+          - /url: index.htm
+        - text: "|"
+      - listitem [ref=f5e247]:
+        - link "About Us" [ref=f5e248] [cursor=pointer]:
+          - /url: about.htm
+        - text: "|"
+      - listitem [ref=f5e249]:
+        - link "Services" [ref=f5e250] [cursor=pointer]:
+          - /url: services.htm
+        - text: "|"
+      - listitem [ref=f5e251]:
+        - link "Products" [ref=f5e252] [cursor=pointer]:
+          - /url: http://www.parasoft.com/jsp/products.jsp
+        - text: "|"
+      - listitem [ref=f5e253]:
+        - link "Locations" [ref=f5e254] [cursor=pointer]:
+          - /url: http://www.parasoft.com/jsp/pr/contacts.jsp
+        - text: "|"
+      - listitem [ref=f5e255]:
+        - link "Site Map" [ref=f5e256] [cursor=pointer]:
+          - /url: sitemap.htm
+        - text: "|"
+      - listitem [ref=f5e257]:
+        - link "Contact Us" [ref=f5e258] [cursor=pointer]:
+          - /url: contact.htm
+    - paragraph [ref=f5e259]: © Parasoft. All rights reserved.
+    - list [ref=f5e260]:
+      - listitem [ref=f5e261]: "Visit us at:"
+      - listitem [ref=f5e262]:
+        - link "www.parasoft.com" [ref=f5e263] [cursor=pointer]:
+          - /url: http://www.parasoft.com/
