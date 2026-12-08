@@ -1,0 +1,92 @@
+- generic [ref=f8e1]:
+  - generic [ref=f8e2]:
+    - generic [ref=f8e3]:
+      - link:
+        - /url: admin.htm
+        - img [ref=f8e4] [cursor=pointer]
+      - link "ParaBank":
+        - /url: index.htm
+        - img "ParaBank" [ref=f8e5] [cursor=pointer]
+      - paragraph [ref=f8e6]: Experience the difference
+    - generic [ref=f8e7]:
+      - list [ref=f8e8]:
+        - listitem [ref=f8e9]: Solutions
+        - listitem [ref=f8e10]:
+          - link "About Us" [ref=f8e11] [cursor=pointer]:
+            - /url: about.htm
+        - listitem [ref=f8e12]:
+          - link "Services" [ref=f8e13] [cursor=pointer]:
+            - /url: services.htm
+        - listitem [ref=f8e14]:
+          - link "Products" [ref=f8e15] [cursor=pointer]:
+            - /url: http://www.parasoft.com/jsp/products.jsp
+        - listitem [ref=f8e16]:
+          - link "Locations" [ref=f8e17] [cursor=pointer]:
+            - /url: http://www.parasoft.com/jsp/pr/contacts.jsp
+        - listitem [ref=f8e18]:
+          - link "Admin Page" [ref=f8e19] [cursor=pointer]:
+            - /url: admin.htm
+      - list [ref=f8e20]:
+        - listitem [ref=f8e21]:
+          - link "home" [ref=f8e22] [cursor=pointer]:
+            - /url: index.htm
+        - listitem [ref=f8e23]:
+          - link "about" [ref=f8e24] [cursor=pointer]:
+            - /url: about.htm
+        - listitem [ref=f8e25]:
+          - link "contact" [ref=f8e26] [cursor=pointer]:
+            - /url: contact.htm
+    - generic [ref=f8e27]:
+      - generic [ref=f8e28]:
+        - heading "Customer Login" [level=2] [ref=f8e29]
+        - generic [ref=f8e30]:
+          - generic [ref=f8e31]:
+            - paragraph [ref=f8e32]: Username
+            - textbox [active] [ref=f8e34]
+            - paragraph [ref=f8e35]: Password
+            - textbox [ref=f8e37]
+            - button "Log In" [ref=f8e39] [cursor=pointer]
+          - paragraph [ref=f8e40]:
+            - link "Forgot login info?" [ref=f8e41] [cursor=pointer]:
+              - /url: lookup.htm
+          - paragraph [ref=f8e42]:
+            - link "Register" [ref=f8e43] [cursor=pointer]:
+              - /url: register.htm
+      - generic [ref=f8e44]:
+        - heading "Error!" [level=1] [ref=f8e45]
+        - paragraph [ref=f8e46]: An internal error has occurred and has been logged.
+  - generic [ref=f8e48]:
+    - list [ref=f8e49]:
+      - listitem [ref=f8e50]:
+        - link "Home" [ref=f8e51] [cursor=pointer]:
+          - /url: index.htm
+        - text: "|"
+      - listitem [ref=f8e52]:
+        - link "About Us" [ref=f8e53] [cursor=pointer]:
+          - /url: about.htm
+        - text: "|"
+      - listitem [ref=f8e54]:
+        - link "Services" [ref=f8e55] [cursor=pointer]:
+          - /url: services.htm
+        - text: "|"
+      - listitem [ref=f8e56]:
+        - link "Products" [ref=f8e57] [cursor=pointer]:
+          - /url: http://www.parasoft.com/jsp/products.jsp
+        - text: "|"
+      - listitem [ref=f8e58]:
+        - link "Locations" [ref=f8e59] [cursor=pointer]:
+          - /url: http://www.parasoft.com/jsp/pr/contacts.jsp
+        - text: "|"
+      - listitem [ref=f8e60]:
+        - link "Site Map" [ref=f8e61] [cursor=pointer]:
+          - /url: sitemap.htm
+        - text: "|"
+      - listitem [ref=f8e62]:
+        - link "Contact Us" [ref=f8e63] [cursor=pointer]:
+          - /url: contact.htm
+    - paragraph [ref=f8e64]: © Parasoft. All rights reserved.
+    - list [ref=f8e65]:
+      - listitem [ref=f8e66]: "Visit us at:"
+      - listitem [ref=f8e67]:
+        - link "www.parasoft.com" [ref=f8e68] [cursor=pointer]:
+          - /url: http://www.parasoft.com/

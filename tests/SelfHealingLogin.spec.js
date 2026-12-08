@@ -1,6 +1,21 @@
 import { expect, test } from "@playwright/test";
 
 async function findVisibleLocator(page, description, candidates) {
+  await expect
+    .poll(
+      async () => {
+        for (const locator of candidates) {
+          if ((await locator.count()) > 0 && (await locator.first().isVisible())) {
+            return true;
+          }
+        }
+
+        return false;
+      },
+      { message: `A visible locator for ${description} should be available` },
+    )
+    .toBe(true);
+
   for (const locator of candidates) {
     if ((await locator.count()) > 0 && (await locator.first().isVisible())) {
       return locator.first();
